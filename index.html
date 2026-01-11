@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ironfade - Premium Barbershop</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Fancybox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    
+    <!-- Favicon SVG -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23A18D6D' width='100' height='100' rx='0'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='%23252523' font-family='Arial Black'%3EIF%3C/text%3E%3C/svg%3E">
+    
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader__content">
+            <div class="preloader__logo">IRONFADE</div>
+            <div class="preloader__bar">
+                <div class="preloader__progress"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor cursor--follower"></div>
+    
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay"></div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="mobile-menu__close"><i class="bi bi-x-lg"></i></button>
+        <ul class="mobile-menu__nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu__social">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+    </div>
+    
+    <!-- Top Bar -->
+    <div class="topbar">
+        <div class="container">
+            <div class="topbar__inner">
+                <div class="topbar__social">
+                    <span class="topbar__social-label">Follow Us</span>
+                    <div class="topbar__social-icons">
+                        <a href="#" class="topbar__social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="topbar__social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="topbar__social-link"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="topbar__social-link"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="topbar__contact">
+                    <a href="mailto:info@ironfade.com" class="topbar__contact-item">
+                        <i class="bi bi-envelope"></i>
+                        <span>info@ironfade.com</span>
+                    </a>
+                    <a href="tel:+1234567890" class="topbar__contact-item">
+                        <i class="bi bi-telephone"></i>
+                        <span>+1 234 567 890</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="navbar__inner">
+                <a href="#" class="navbar__logo">IRONFADE</a>
+                <ul class="navbar__menu">
+                    <li><a href="#home" class="navbar__link">Home</a></li>
+                    <li><a href="#about" class="navbar__link">About</a></li>
+                    <li><a href="#services" class="navbar__link">Services</a></li>
+                    <li><a href="#pricing" class="navbar__link">Pricing</a></li>
+                    <li><a href="#gallery" class="navbar__link">Gallery</a></li>
+                    <li><a href="#contact" class="navbar__link">Contact</a></li>
+                </ul>
+                <div class="navbar__cta">
+                    <a href="#appointment" class="btn btn--primary">Book Now</a>
+                </div>
+                <button class="navbar__toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero__content" data-aos="fade-up">
+                <div class="hero__label">Premium Grooming Experience</div>
+                <h1 class="hero__title">Craft Your Signature Style</h1>
+                <div class="hero__buttons">
+                    <a href="#appointment" class="btn btn--primary">Book Appointment</a>
+                    <a href="#services" class="btn btn--secondary">Our Services</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span class="hero__scroll-text">Scroll</span>
+            <div class="hero__scroll-indicator"></div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about__grid">
+                <div class="image-frame" data-aos="fade-up">
+                    <img src="./assets/img/barber-1.png" alt="About Ironfade">
+                </div>
+                <div class="about__content" data-aos="fade-up">
+                    <div class="about__label">About Us</div>
+                    <h2 class="about__title">Where Tradition Meets Modern Style</h2>
+                    <p class="about__text">At Ironfade, we believe that a great haircut is more than just a service—it's an experience. Our skilled barbers combine time-honored techniques with contemporary trends to deliver results that exceed expectations.</p>
+                    <p class="about__text">Founded in 2015, we've built a reputation for excellence in men's grooming. Every client receives personalized attention in our welcoming, sophisticated environment.</p>
+                    <a href="#services" class="btn btn--primary">Explore Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section__header" data-aos="fade-up">
+                <div class="section__label">What We Offer</div>
+                <h2 class="section__title">Our Services</h2>
+            </div>
+            <div class="services__grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-card__icon">
+                        <i class="bi bi-scissors"></i>
+                    </div>
+                    <h4 class="service-card__title">Precision Haircut</h4>
+                    <p class="service-card__text">Expert cutting techniques tailored to your face shape and personal style preferences.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-card__icon">
+                        <i class="bi bi-brush"></i>
+                    </div>
+                    <h4 class="service-card__title">Beard Grooming</h4>
+                    <p class="service-card__text">Complete beard shaping, trimming, and conditioning for the perfect facial hair.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-card__icon">
+                        <i class="bi bi-droplet"></i>
+                    </div>
+                    <h4 class="service-card__title">Hot Towel Shave</h4>
+                    <p class="service-card__text">Traditional straight razor shave with hot towels for a smooth, refreshing finish.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-card__icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+                    <h4 class="service-card__title">Hair Styling</h4>
+                    <p class="service-card__text">Professional styling and product recommendations for your lifestyle and hair type.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-card__icon">
+                        <i class="bi bi-palette"></i>
+                    </div>
+                    <h4 class="service-card__title">Hair Coloring</h4>
+                    <p class="service-card__text">Modern coloring techniques including highlights, lowlights, and gray coverage.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-card__icon">
+                        <i class="bi bi-gem"></i>
+                    </div>
+                    <h4 class="service-card__title">Scalp Treatment</h4>
+                    <p class="service-card__text">Revitalizing treatments to promote healthy hair growth and scalp wellness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Video Section -->
+    <section class="cta-video">
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="cta-video__play" data-fancybox>
+            <i class="bi bi-play-fill"></i>
+        </a>
+    </section>
+    
+    <!-- Pricing Section -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <div class="section__header" data-aos="fade-up">
+                <div class="section__label">Our Packages</div>
+                <h2 class="section__title">Pricing Plans</h2>
+            </div>
+            <div class="pricing__grid">
+                <div class="pricing-card" data-aos="fade-up">
+                    <div class="pricing-card__label">Basic</div>
+                    <div class="pricing-card__price">
+                        <span class="pricing-card__currency">$</span>
+                        <span class="pricing-card__amount">35</span>
+                        <span class="pricing-card__duration">/ visit</span>
+                    </div>
+                    <p class="pricing-card__desc">Essential grooming for the modern man</p>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Precision Haircut</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Hair Wash</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Basic Styling</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Neck Cleanup</li>
+                    </ul>
+                    <a href="#appointment" class="btn btn--secondary">Choose Plan</a>
+                </div>
+                <div class="pricing-card pricing-card--featured" data-aos="fade-up">
+                    <div class="pricing-card__badge">Most Popular</div>
+                    <div class="pricing-card__label">Premium</div>
+                    <div class="pricing-card__price">
+                        <span class="pricing-card__currency">$</span>
+                        <span class="pricing-card__amount">55</span>
+                        <span class="pricing-card__duration">/ visit</span>
+                    </div>
+                    <p class="pricing-card__desc">Complete grooming experience</p>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Precision Haircut</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Beard Grooming</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Hot Towel Shave</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Premium Styling</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Face Massage</li>
+                    </ul>
+                    <a href="#appointment" class="btn btn--primary">Choose Plan</a>
+                </div>
+                <div class="pricing-card" data-aos="fade-up">
+                    <div class="pricing-card__label">Executive</div>
+                    <div class="pricing-card__price">
+                        <span class="pricing-card__currency">$</span>
+                        <span class="pricing-card__amount">85</span>
+                        <span class="pricing-card__duration">/ visit</span>
+                    </div>
+                    <p class="pricing-card__desc">The ultimate luxury treatment</p>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> All Premium Services</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Scalp Treatment</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Hair Coloring</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Complimentary Beverage</li>
+                        <li class="pricing-card__feature"><i class="bi bi-check-lg"></i> Priority Booking</li>
+                    </ul>
+                    <a href="#appointment" class="btn btn--secondary">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section__header" data-aos="fade-up">
+                <div class="section__label">Our Work</div>
+                <h2 class="section__title">Gallery</h2>
+            </div>
+            <div class="gallery__grid">
+                <a href="./assets/img/card-1.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-1.jpg" alt="Gallery 1" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+                <a href="./assets/img/card-2.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-2.jpg" alt="Gallery 2" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+                <a href="./assets/img/card-3.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-3.jpg" alt="Gallery 3" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+                <a href="./assets/img/card-4.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-4.jpg" alt="Gallery 4" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+                <a href="./assets/img/card-5.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-5.jpg" alt="Gallery 5" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+                <a href="./assets/img/card-6.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-6.jpg" alt="Gallery 6" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+                <a href="./assets/img/card-7.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-7.jpg" alt="Gallery 7" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+                <a href="./assets/img/card-8.jpg" class="gallery__item" data-fancybox="gallery" data-aos="fade-up">
+                    <img src="./assets/img/card-8.jpg" alt="Gallery 8" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section class="section features">
+        <div class="container">
+            <div class="features__grid">
+                <div class="image-frame" data-aos="fade-up">
+                    <img src="./assets/img/barber-3.png" alt="Features" class="features__image">
+                </div>
+                <div class="features__content" data-aos="fade-up">
+                    <div class="features__label">Why Choose Us</div>
+                    <h2 class="features__title">What Sets Us Apart</h2>
+                    <div class="features__list">
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Certified Master Barbers</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Premium Products Only</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Relaxing Atmosphere</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Online Booking System</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Personalized Consultations</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Satisfaction Guaranteed</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Complimentary Beverages</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Loyalty Rewards Program</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Reviews Section -->
+    <section class="section reviews">
+        <div class="container">
+            <div class="section__header" data-aos="fade-up">
+                <div class="section__label">Testimonials</div>
+                <h2 class="section__title">Client Reviews</h2>
+            </div>
+        </div>
+        <div class="reviews__track">
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-1.png" alt="John D." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>John Davidson</h5>
+                        <span class="review-card__location">New York, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Best barbershop experience I've ever had. The attention to detail is incredible and the atmosphere is so relaxing. Highly recommend!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-2.png" alt="Mike S." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Michael Smith</h5>
+                        <span class="review-card__location">Brooklyn, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">I've been coming here for years. The consistency and quality never disappoints. My barber knows exactly what I want every time.</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-3.png" alt="David R." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>David Roberts</h5>
+                        <span class="review-card__location">Manhattan, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">The hot towel shave is absolutely worth it. Such a luxurious experience. The staff is professional and friendly. Will definitely return!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-4.png" alt="Chris T." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Chris Thompson</h5>
+                        <span class="review-card__location">Queens, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Finally found a barbershop that understands modern styles. The fade they gave me was absolutely perfect. Top notch service!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <!-- Duplicates for seamless loop -->
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-5.png" alt="John D." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>John Davidson</h5>
+                        <span class="review-card__location">New York, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Best barbershop experience I've ever had. The attention to detail is incredible and the atmosphere is so relaxing. Highly recommend!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-7.png" alt="Mike S." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Michael Smith</h5>
+                        <span class="review-card__location">Brooklyn, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">I've been coming here for years. The consistency and quality never disappoints. My barber knows exactly what I want every time.</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-8.png" alt="David R." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>David Roberts</h5>
+                        <span class="review-card__location">Manhattan, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">The hot towel shave is absolutely worth it. Such a luxurious experience. The staff is professional and friendly. Will definitely return!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-1.png" alt="Chris T." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Chris Thompson</h5>
+                        <span class="review-card__location">Queens, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Finally found a barbershop that understands modern styles. The fade they gave me was absolutely perfect. Top notch service!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="reviews__track reviews__track--reverse">
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-8.png" alt="Andrew L." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Andrew Lewis</h5>
+                        <span class="review-card__location">Bronx, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Great vibes, great cuts, great people. What more could you ask for? This place has become my go-to spot for all grooming needs.</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-7.png" alt="Ryan M." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Ryan Martinez</h5>
+                        <span class="review-card__location">Jersey City, NJ</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Worth every penny. The premium package includes an amazing scalp massage that is incredibly relaxing. Five stars all the way!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-6.png" alt="Kevin W." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Kevin Williams</h5>
+                        <span class="review-card__location">Staten Island, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">The online booking system makes it so convenient. Never have to wait, always get exactly what I want. Professional team!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-5.png" alt="James B." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>James Brown</h5>
+                        <span class="review-card__location">Hoboken, NJ</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Been to many barbershops but this one stands out. The ambiance, the service, and the results are all exceptional. Love it here!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <!-- Duplicates for seamless loop -->
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-4.png" alt="Andrew L." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Andrew Lewis</h5>
+                        <span class="review-card__location">Bronx, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Great vibes, great cuts, great people. What more could you ask for? This place has become my go-to spot for all grooming needs.</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-3.png" alt="Ryan M." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Ryan Martinez</h5>
+                        <span class="review-card__location">Jersey City, NJ</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Worth every penny. The premium package includes an amazing scalp massage that is incredibly relaxing. Five stars all the way!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-2.png" alt="Kevin W." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>Kevin Williams</h5>
+                        <span class="review-card__location">Staten Island, NY</span>
+                    </div>
+                </div>
+                <p class="review-card__text">The online booking system makes it so convenient. Never have to wait, always get exactly what I want. Professional team!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-card__header">
+                    <div class="review-card__avatar">
+                        <img src="./assets/img/avatar-1.png" alt="James B." class="review-card__image">
+                        <div class="review-card__badge"><i class="bi bi-check"></i></div>
+                    </div>
+                    <div class="review-card__info">
+                        <h5>James Brown</h5>
+                        <span class="review-card__location">Hoboken, NJ</span>
+                    </div>
+                </div>
+                <p class="review-card__text">Been to many barbershops but this one stands out. The ambiance, the service, and the results are all exceptional. Love it here!</p>
+                <div class="review-card__footer">
+                    <div class="review-card__rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="review-card__platform">
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Team Section -->
+    <section class="section team" id="team">
+        <div class="container">
+            <div class="section__header" data-aos="fade-up">
+                <div class="section__label">Meet The Experts</div>
+                <h2 class="section__title">Our Team</h2>
+            </div>
+            <div class="team__grid">
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-card__image-wrapper">
+                        <img src="./assets/img/barber-1.png" alt="Marcus Johnson" class="team-card__image">
+                        <div class="team-card__social">
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card__content">
+                        <h4 class="team-card__name">Marcus Johnson</h4>
+                        <p class="team-card__role">Master Barber</p>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-card__image-wrapper">
+                        <img src="./assets/img/barber-2.png" alt="Daniel Rivera" class="team-card__image">
+                        <div class="team-card__social">
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card__content">
+                        <h4 class="team-card__name">Daniel Rivera</h4>
+                        <p class="team-card__role">Senior Barber</p>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-card__image-wrapper">
+                        <img src="./assets/img/barber-3.png" alt="Anthony Brooks" class="team-card__image">
+                        <div class="team-card__social">
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card__content">
+                        <h4 class="team-card__name">Anthony Brooks</h4>
+                        <p class="team-card__role">Creative Stylist</p>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-card__image-wrapper">
+                        <img src="./assets/img/barber-4.png" alt="Chris Mitchell" class="team-card__image">
+                        <div class="team-card__social">
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card__content">
+                        <h4 class="team-card__name">Chris Mitchell</h4>
+                        <p class="team-card__role">Beard Specialist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Appointment Section -->
+    <section class="section appointment" id="appointment">
+        <div class="container">
+            <div class="appointment__wrapper">
+                <form class="appointment__form" data-aos="fade-up">
+                    <h3 class="appointment__form-title">Book Your Appointment</h3>
+                    <div class="form__group">
+                        <label class="form__label" for="name">Full Name</label>
+                        <input type="text" id="name" class="form__input" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form__input" placeholder="Enter your phone" required>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="service">Select Service</label>
+                        <select id="service" class="form__select" required>
+                            <option value="">Choose a service</option>
+                            <option value="haircut">Precision Haircut</option>
+                            <option value="beard">Beard Grooming</option>
+                            <option value="shave">Hot Towel Shave</option>
+                            <option value="styling">Hair Styling</option>
+                            <option value="coloring">Hair Coloring</option>
+                            <option value="scalp">Scalp Treatment</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="date">Preferred Date</label>
+                        <input type="date" id="date" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="time">Preferred Time</label>
+                        <select id="time" class="form__select" required>
+                            <option value="">Choose a time</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form__submit">
+                        <button type="submit" class="btn btn--primary">Book Appointment</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Blog Section -->
+    <section class="section blog" id="blog">
+        <div class="container">
+            <div class="section__header" data-aos="fade-up">
+                <div class="section__label">Latest News</div>
+                <h2 class="section__title">From The Blog</h2>
+            </div>
+            <div class="blog__grid">
+                <article class="blog-card" data-aos="fade-up">
+                    <div class="blog-card__image-wrapper">
+                        <img src="./assets/img/card-1.jpg" alt="Blog Post" class="blog-card__image">
+                        <div class="blog-card__overlay">
+                            <div class="blog-card__arrow">
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card__content">
+                        <div class="blog-card__meta">
+                            <span>Dec 15, 2024</span>
+                            <span class="blog-card__divider">|</span>
+                            <span>Trends</span>
+                        </div>
+                        <h4 class="blog-card__title">
+                            <a href="#">Top 10 Haircut Trends for 2025 You Need to Know</a>
+                        </h4>
+                        <div class="blog-card__line"></div>
+                        <p class="blog-card__excerpt">Discover the hottest haircut styles that are set to dominate the grooming scene in the coming year. From classic fades to modern textures.</p>
+                    </div>
+                </article>
+                <article class="blog-card" data-aos="fade-up">
+                    <div class="blog-card__image-wrapper">
+                        <img src="./assets/img/card-2.jpg" alt="Blog Post" class="blog-card__image">
+                        <div class="blog-card__overlay">
+                            <div class="blog-card__arrow">
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card__content">
+                        <div class="blog-card__meta">
+                            <span>Dec 10, 2024</span>
+                            <span class="blog-card__divider">|</span>
+                            <span>Grooming</span>
+                        </div>
+                        <h4 class="blog-card__title">
+                            <a href="#">The Ultimate Guide to Beard Maintenance at Home</a>
+                        </h4>
+                        <div class="blog-card__line"></div>
+                        <p class="blog-card__excerpt">Learn professional tips and tricks to keep your beard looking sharp between barbershop visits. Essential products and techniques revealed.</p>
+                    </div>
+                </article>
+                <article class="blog-card" data-aos="fade-up">
+                    <div class="blog-card__image-wrapper">
+                        <img src="./assets/img/card-3.jpg" alt="Blog Post" class="blog-card__image">
+                        <div class="blog-card__overlay">
+                            <div class="blog-card__arrow">
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card__content">
+                        <div class="blog-card__meta">
+                            <span>Dec 5, 2024</span>
+                            <span class="blog-card__divider">|</span>
+                            <span>Products</span>
+                        </div>
+                        <h4 class="blog-card__title">
+                            <a href="#">Why Premium Hair Products Make All The Difference</a>
+                        </h4>
+                        <div class="blog-card__line"></div>
+                        <p class="blog-card__excerpt">Understanding the importance of quality grooming products and how they can transform your daily routine. Investment in your appearance.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Instagram Section -->
+    <section class="instagram">
+        <div class="container">
+            <div class="instagram__grid">
+                <a href="#" class="instagram__item">
+                    <img src="./assets/img/card-1.jpg" alt="Instagram" class="instagram__image">
+                    <div class="instagram__overlay">
+                        <i class="bi bi-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram__item">
+                    <img src="./assets/img/card-2.jpg" alt="Instagram" class="instagram__image">
+                    <div class="instagram__overlay">
+                        <i class="bi bi-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram__item">
+                    <img src="./assets/img/card-3.jpg" alt="Instagram" class="instagram__image">
+                    <div class="instagram__overlay">
+                        <i class="bi bi-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram__item">
+                    <img src="./assets/img/card-4.jpg" alt="Instagram" class="instagram__image">
+                    <div class="instagram__overlay">
+                        <i class="bi bi-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram__item">
+                    <img src="./assets/img/card-6.jpg" alt="Instagram" class="instagram__image">
+                    <div class="instagram__overlay">
+                        <i class="bi bi-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram__item">
+                    <img src="./assets/img/card-7.jpg" alt="Instagram" class="instagram__image">
+                    <div class="instagram__overlay">
+                        <i class="bi bi-instagram"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__info">
+                    <div class="footer__brand">IRONFADE</div>
+                    <p class="footer__text">Premium barbershop experience in the heart of the city. Where tradition meets modern style for the discerning gentleman.</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h5 class="footer__title">Quick Links</h5>
+                    <ul class="footer__links">
+                        <li class="footer__link"><a href="#home">Home</a></li>
+                        <li class="footer__link"><a href="#about">About Us</a></li>
+                        <li class="footer__link"><a href="#services">Services</a></li>
+                        <li class="footer__link"><a href="#pricing">Pricing</a></li>
+                        <li class="footer__link"><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h5 class="footer__title">Services</h5>
+                    <ul class="footer__links">
+                        <li class="footer__link"><a href="#">Haircuts</a></li>
+                        <li class="footer__link"><a href="#">Beard Grooming</a></li>
+                        <li class="footer__link"><a href="#">Hot Towel Shave</a></li>
+                        <li class="footer__link"><a href="#">Hair Styling</a></li>
+                        <li class="footer__link"><a href="#">Coloring</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h5 class="footer__title">Business Hours</h5>
+                    <ul class="footer__hours">
+                        <li><span>Monday</span><span>9:00 - 20:00</span></li>
+                        <li><span>Tuesday</span><span>9:00 - 20:00</span></li>
+                        <li><span>Wednesday</span><span>9:00 - 20:00</span></li>
+                        <li><span>Thursday</span><span>9:00 - 20:00</span></li>
+                        <li><span>Friday</span><span>9:00 - 21:00</span></li>
+                        <li><span>Saturday</span><span>10:00 - 18:00</span></li>
+                        <li><span>Sunday</span><span>Closed</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">&copy; 2024 Ironfade. All rights reserved. Crafted with precision.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Fancybox -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script src="./assets/js/app.js"></script>
+
+</body>
+</html>
